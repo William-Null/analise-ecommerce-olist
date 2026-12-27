@@ -1,0 +1,10 @@
+# Dados baixados e gerados (recriados pelos scripts)
+data/
+*.duckdb
+
+# Python
+__pycache__/
+.venv/
+
+# Power BI
+*.pbix.bak
