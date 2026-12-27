@@ -20,7 +20,7 @@ Projeto de portfólio de análise de dados com o dataset público da Olist, um m
 | Faturamento em produtos | R$ 13,4 milhões |
 | Ticket médio | R$ 137,37 |
 | Crescimento jan–ago 2018 vs. jan–ago 2017 | +138% |
-| Pedidos entregues com atraso | 6,7% |
+| Pedidos entregues com atraso | 6,8% |
 | Clientes que compraram mais de uma vez | 3,0% |
 
 - **O atraso derruba a avaliação.** Pedidos entregues no prazo têm nota média de 4,29. Pedidos atrasados caem para 2,27, e 62% deles recebem nota 1 ou 2, contra 9% dos pedidos no prazo. É a alavanca mais clara de satisfação nos dados.
