@@ -90,7 +90,7 @@ Nota Média = AVERAGE ( f_pedidos[nota_avaliacao] )
 
 % Notas 1 e 2 =
 DIVIDE (
-    CALCULATE ( COUNTROWS ( f_pedidos ), f_pedidos[nota_avaliacao] <= 2 ),
+    CALCULATE ( COUNTROWS ( f_pedidos ), f_pedidos[nota_avaliacao] <= 2, NOT ISBLANK ( f_pedidos[nota_avaliacao] ) ),
     CALCULATE ( COUNTROWS ( f_pedidos ), NOT ISBLANK ( f_pedidos[nota_avaliacao] ) )
 )
 ```
