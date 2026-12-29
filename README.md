@@ -29,6 +29,26 @@ Projeto de portfólio de análise de dados com o dataset público da Olist, um m
 - **A Black Friday é o pico do período.** Novembro de 2017 cresceu 52% sobre outubro e foi o maior mês de 2017. Depois disso, o faturamento se estabilizou em um novo patamar, entre R$ 838 mil e R$ 994 mil por mês em 2018.
 - **A recompra é baixa.** Só 3% dos clientes fizeram mais de um pedido, o que indica espaço para ações de retenção.
 
+## Dashboard
+
+**Visão geral:** faturamento, pedidos e ticket médio, com o pico de novembro de 2017.
+
+![Página Visão geral do dashboard](docs/img/01_visao_geral.png)
+
+**Produtos:** as 15 maiores categorias, a curva ABC e o Pareto do faturamento.
+
+![Página Produtos do dashboard](docs/img/02_produtos.png)
+
+**Logística e satisfação:** o efeito do atraso na nota do cliente e os estados com mais atraso.
+
+![Página Logística e satisfação do dashboard](docs/img/03_logistica.png)
+
+**Clientes:** distribuição por estado, ticket médio e recompra.
+
+![Página Clientes do dashboard](docs/img/04_clientes.png)
+
+> O dashboard usa o estado do cadastro do cliente, e as conclusões acima usam o estado do pedido. Por isso, alguns percentuais de atraso diferem em 0,1 ponto (Maranhão: 17,6% e 17,5%).
+
 ## Estrutura
 
 ```
@@ -74,7 +94,7 @@ As tabelas tratadas ficam em `data/processed`. Para o PostgreSQL, rode `sql/01_s
 
 ## Próximos passos
 
-- [ ] Dashboard no Power BI com prints em `docs/img`
+- [x] Dashboard no Power BI com prints em `docs/img`
 - [ ] Análise de frete por região e categoria
 - [ ] Coortes de recompra por mês da primeira compra
 

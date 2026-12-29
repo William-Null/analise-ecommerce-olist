@@ -14,10 +14,10 @@ Quatro páginas, com o mesmo cabeçalho: título, segmentação de período (`d_
 
 ## 3. Logística e satisfação
 - Cartões: % Atraso, Dias Médios Entrega, Nota Média
-- Gráfico de colunas agrupadas: Nota Média e % Notas 1 e 2 por `f_pedidos[atrasado]`
+- Gráfico de colunas agrupadas: Nota Média e % Notas 1 e 2 por `f_pedidos[Situação da entrega]`, só pedidos entregues
 - Mapa ou barras: % Atraso por `d_clientes[uf]`
 
 ## 4. Clientes
 - Cartões: Clientes, % Recompra
-- Mapa: Clientes por `d_clientes[uf]`
+- Gráfico de barras: Clientes por `d_clientes[uf]`
 - Tabela: `d_clientes[uf]`, Clientes, Ticket Médio, % Atraso

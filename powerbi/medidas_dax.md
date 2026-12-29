@@ -14,6 +14,18 @@ Modelo: as cinco tabelas de `data/processed` mais a tabela calendário abaixo.
 
 Em `f_pedidos`, crie a coluna `data = DATEVALUE(f_pedidos[data_compra])` (ou mude o tipo no Power Query) para ligar à calendário.
 
+Para os gráficos de satisfação, crie também o rótulo da entrega e ordene a coluna por `atrasado`:
+
+```dax
+Situação da entrega =
+SWITCH (
+    TRUE (),
+    NOT f_pedidos[entregue], "Não entregue",
+    f_pedidos[atrasado], "Com atraso",
+    "No prazo"
+)
+```
+
 ## Tabela calendário
 
 ```dax
